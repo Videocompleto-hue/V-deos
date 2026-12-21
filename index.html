@@ -1,0 +1,645 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- GOOGLE ANALYTICS 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4MZVNMRFCB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4MZVNMRFCB');
+</script>
+
+<title>Vídeo</title>
+
+<!-- PREVIEW X / TWITTER -->
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="8:14">
+<meta name="twitter:title" content="8:14">
+<meta property="og:description" content="Assistir vídeo">
+<meta name="twitter:description" content="Assistir vídeo">
+<meta property="og:image" content="https://imgur.com/7meNvXx.png">
+<meta name="twitter:image" content="https://imgur.com/7meNvXx.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<style>
+#navbar-iframe,
+.navbar,
+.blogger-click,
+.post-share-buttons,
+.share-buttons,
+.blog-feeds,
+.feed-links,
+.Attribution,
+.header-bar,
+header,
+.header,
+.Header,
+.blog-header,
+[class*="search"],
+[id*="search"],
+[class*="share"],
+[id*="share"] {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    max-height: 0 !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: #0d47a1 !important;
+    font-family: Arial, sans-serif;
+    color: #111111;
+    overflow-x: hidden;
+}
+
+/* FUNDO AZUL COBRINDO TODA A TELA */
+.overlay {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 14px 32px;
+    background: linear-gradient(160deg, #1565c0 0%, #0d47a1 55%, #082a63 100%);
+    z-index: 999999;
+}
+
+/* CONTEÚDO CENTRALIZADO E MAIOR */
+.content {
+    width: 100%;
+    max-width: 920px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* QUADRO DO VÍDEO MAIOR E CENTRALIZADO */
+.video-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1.12;
+    min-height: 550px;
+    max-height: 82vh;
+    background: radial-gradient(circle at center, #1d2229 0%, #0b0d10 100%);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    margin: 0 auto;
+    user-select: none;
+}
+
+.video-backdrop {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0.08) 45%, rgba(0,0,0,0.78) 100%),
+        radial-gradient(circle at 25% 30%, rgba(255,255,255,0.06), transparent 60%);
+    z-index: 1;
+}
+
+.video-title {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: rgba(0, 0, 0, 0.68);
+    color: #ffffff;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    z-index: 2;
+}
+
+.video-hd {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: rgba(0, 0, 0, 0.65);
+    color: #ffffff;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    z-index: 2;
+}
+
+/* BOTÃO CENTRAL PULSANTE */
+.play {
+    display: flex;
+    position: absolute;
+    top: 47%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 84px;
+    height: 84px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(229, 9, 20, 0.92);
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 4;
+    animation: pulseBtn 1.45s infinite;
+}
+
+.play:hover {
+    background: #ff1722;
+}
+
+.play.hidden {
+    display: none;
+}
+
+.play:after {
+    content: "";
+    border-left: 28px solid #ffffff;
+    border-top: 16px solid transparent;
+    border-bottom: 16px solid transparent;
+    margin-left: 6px;
+}
+
+@keyframes pulseBtn {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        box-shadow: 0 0 0 0 rgba(229, 9, 20, 0.72);
+    }
+    70% {
+        transform: translate(-50%, -50%) scale(1.09);
+        box-shadow: 0 0 0 22px rgba(229, 9, 20, 0);
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        box-shadow: 0 0 0 0 rgba(229, 9, 20, 0);
+    }
+}
+
+/* BARRA DE TEMPO VERMELHA ESTILO PLAYER REAL */
+.controls {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 16px 14px;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.92)
+    );
+    color: #ffffff;
+    z-index: 3;
+}
+
+.progress {
+    position: relative;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.buffered {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 42%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.35);
+    border-radius: 10px;
+}
+
+.bar {
+    position: relative;
+    width: 24%;
+    height: 100%;
+    background: #ff0000;
+    border-radius: 10px;
+}
+
+.bar::after {
+    content: "";
+    position: absolute;
+    right: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 13px;
+    height: 13px;
+    background: #ff0000;
+    border-radius: 50%;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.65);
+}
+
+.controls-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.controls-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.controls-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    opacity: 0.85;
+}
+
+.time {
+    font-size: 12px;
+    color: #ffffff;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ANEL DE CARREGAMENTO (APENAS O ANEL, SEM TEXTO) */
+.loading {
+    display: none;
+    position: absolute;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.72);
+    z-index: 5;
+}
+
+.loading.show {
+    display: flex;
+}
+
+.spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid rgba(255, 255, 255, 0.22);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* AVISO DE ERRO FLUTUANTE EM CIMA DO VÍDEO */
+.error-box {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(100% - 28px);
+    max-width: 440px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 16px;
+    padding: 22px 20px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+    z-index: 6;
+    animation: appear 0.35s ease;
+}
+
+.error-box.show {
+    display: block;
+}
+
+.error-icon {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #fee2e2;
+    color: #dc2626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.error-text {
+    color: #1f2937;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.btn-resolve {
+    display: block;
+    width: 100%;
+    padding: 13px 16px;
+    background: #0d47a1;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-resolve:hover {
+    background: #1565c0;
+}
+
+/* PASSO A PASSO COM AS IMAGENS */
+.warning {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(100% - 28px);
+    max-width: 620px;
+    max-height: calc(100% - 28px);
+    overflow-y: auto;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+    z-index: 7;
+    animation: appear 0.35s ease;
+}
+
+.warning.show {
+    display: block;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -46%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.instruction-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+/* PASSOS */
+.steps {
+    display: flex;
+    gap: 12px;
+}
+
+.step {
+    flex: 1;
+    min-width: 0;
+    background: #f7f7f7;
+    border: 1px solid #e5e5e5;
+    border-radius: 11px;
+    padding: 10px;
+}
+
+.step-number {
+    font-size: 12px;
+    font-weight: bold;
+    color: #0d47a1;
+    margin-bottom: 6px;
+}
+
+.step-description {
+    font-size: 12px;
+    color: #555555;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.step img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 7px;
+}
+
+.footer {
+    text-align: center;
+    color: #888888;
+    font-size: 11px;
+    margin-top: 14px;
+}
+
+@media(max-width:520px) {
+    .overlay {
+        padding: 12px 10px 28px;
+    }
+
+    .video-box {
+        aspect-ratio: 4 / 5.2;
+        min-height: 540px;
+        border-radius: 15px;
+    }
+
+    .warning,
+    .error-box {
+        padding: 16px 14px;
+    }
+
+    .steps {
+        gap: 8px;
+    }
+
+    .step {
+        padding: 7px;
+    }
+
+    .step-description {
+        font-size: 11px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay" id="grokOverlay">
+
+    <main class="content">
+
+        <div class="video-box">
+
+            <div class="video-backdrop"></div>
+            <div class="video-title">8:14</div>
+            <div class="video-hd">HD</div>
+
+            <button class="play" id="playButton" type="button" aria-label="Reproduzir"></button>
+
+            <div class="controls">
+                <div class="progress">
+                    <div class="buffered"></div>
+                    <div class="bar"></div>
+                </div>
+                <div class="controls-bar">
+                    <div class="controls-left">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#ffffff">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="#ffffff">
+                            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/>
+                        </svg>
+                        <span class="time">01:58 / 8:14</span>
+                    </div>
+                    <div class="controls-right">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="#ffffff">
+                            <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+            </div>
+
+            <section class="error-box" id="errorBox">
+                <div class="error-icon">!</div>
+                <div class="error-text">
+                    Ocorreu um erro ao carregar o vídeo. Seu navegador não é compatível com este conteúdo. Tente utilizar outro navegador para continuar.
+                </div>
+                <button class="btn-resolve" id="resolveBtn" type="button">
+                    Como resolver
+                </button>
+            </section>
+
+            <section class="warning" id="warning">
+
+                <div class="instruction-title">
+                    Passo a passo:
+                </div>
+
+                <div class="steps">
+
+                    <div class="step">
+                        <div class="step-number">PASSO 1</div>
+                        <div class="step-description">
+                            Toque nos três pontinhos do navegador interno.
+                        </div>
+                        <img
+                            src="https://imgur.com/9tgLLJ0.png"
+                            alt="Passo 1">
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">PASSO 2</div>
+                        <div class="step-description">
+                            Toque em abrir no navegador externo.
+                        </div>
+                        <img
+                            src="https://imgur.com/zFnTWOl.png"
+                            alt="Passo 2">
+                    </div>
+
+                </div>
+
+                <div class="footer">
+                    As opções podem variar conforme o dispositivo.
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+</div>
+
+<script>
+const SHOPEE_LINK = "https://s.shopee.com.br/9KkYKVbFPq";
+
+function limparElementosDoTema() {
+    const overlay = document.getElementById("grokOverlay");
+    if (!overlay) return;
+
+    const seletoresIndesejados = [
+        "header",
+        "nav",
+        "#navbar-iframe",
+        ".navbar",
+        ".header",
+        ".Header",
+        ".blog-header",
+        ".search",
+        ".Search",
+        "[role='banner']",
+        "[role='search']"
+    ];
+
+    document.querySelectorAll(seletoresIndesejados.join(",")).forEach(el => {
+        if (!overlay.contains(el)) {
+            el.remove();
+        }
+    });
+}
+
+function isInAppBrowser() {
+    const ua = navigator.userAgent || navigator.vendor || window.opera;
+    return /Twitter|X-Client|FBAN|FBAV|Instagram|TikTok|BytedanceWebview|wv/i.test(ua);
+}
+
+window.addEventListener("DOMContentLoaded", function() {
+    limparElementosDoTema();
+
+    const loading = document.getElementById("loading");
+    const errorBox = document.getElementById("errorBox");
+    const resolveBtn = document.getElementById("resolveBtn");
+    const warning = document.getElementById("warning");
+    const playButton = document.getElementById("playButton");
+
+    playButton.addEventListener("click", function() {
+        playButton.classList.add("hidden");
+        loading.classList.add("show");
+
+        setTimeout(function() {
+            if (isInAppBrowser()) {
+                loading.classList.remove("show");
+                errorBox.classList.add("show");
+            } else {
+                window.location.href = SHOPEE_LINK;
+            }
+        }, 1500);
+    });
+
+    resolveBtn.addEventListener("click", function() {
+        errorBox.classList.remove("show");
+        warning.classList.add("show");
+    });
+});
+</script>
+
+</body>
+</html>
